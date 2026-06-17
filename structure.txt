@@ -1,0 +1,18 @@
+mzansi-ap-maestro/
+├── .github/workflows/       # Optional CI/CD pipeline configuration
+├── data/                    # Sample Mock Data files for your presentation
+│   ├── purchase_orders.json # Mock internal corporate PO database
+│   ├── goods_received.csv   # Mock warehouse receipt logs
+│   └── mock_invoices/       # Folder containing sample input PDFs (English & Afrikaans)
+├── src/                     # Your core programming logic
+│   ├── __init__.py
+│   ├── agent.py             # Custom LangGraph/LangChain execution flow
+│   ├── prompts.py           # Strictly engineered system prompts matching SARS guidelines
+│   └── utils.py             # Calculations and file handling helpers
+├── uipath_orchestration/    # UiPath Project assets
+│   ├── process.bpmn         # Exported workflow blueprint from Maestro
+│   └── uipath.config.json   # Configuration mapping inputs/outputs to Cloud variables
+├── .gitignore
+├── LICENSE                  # Apache 2.0 License file
+├── requirements.txt         # Python library dependencies
+└── README.md                # The public documentation required for submission
